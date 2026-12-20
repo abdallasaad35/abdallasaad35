@@ -1,24 +1,42 @@
-# Hi, I'm Abdalla Saad
+# Abdalla Saad
 
-I'm an early-career backend developer in Cairo, Egypt, focused on Python, Django REST Framework, and PostgreSQL. I build APIs with authentication, clear data models, automated tests, and practical documentation.
+### Python Backend Developer | Django REST Framework | API Development
+
+Based in Cairo, Egypt. I build documented REST APIs with Django REST Framework, relational data models, authentication, and clear business rules. My portfolio focuses on practical backend workflows and the decisions that keep them reliable.
 
 ## Featured projects
 
-### [Support Desk API](https://github.com/abdallasaad35/support-desk-api)
+### Inventory and Orders API
 
-A versioned Django REST API for customer records and support tickets. It includes token authentication, staff comments, ticket history, filtering and search, OpenAPI documentation, API tests, and a PostgreSQL Docker setup.
+[Repository](https://github.com/abdallasaad35/inventory-orders-api) · [Live API documentation](https://abdallasaad.pythonanywhere.com/api/docs/) · [CI status](https://github.com/abdallasaad35/inventory-orders-api/actions/workflows/ci.yml)
 
-### [Inventory and Orders API](https://github.com/abdallasaad35/inventory-orders-api)
+A Django REST Framework API for inventory and order workflows. It demonstrates transactional order creation, stock validation, price snapshots, audited inventory movements, and safe cancellation with restocking. The public demo exposes the product catalog and API documentation; staff routes remain protected.
 
-A Django REST API for product inventory and order workflows. It demonstrates atomic stock-aware order creation, price snapshots, audited inventory movements, safe cancellation and restocking, API documentation, tests, Docker, and GitHub Actions CI. [Live API docs](https://abdallasaad.pythonanywhere.com/api/docs/)
+**Tools:** Python, Django REST Framework, PostgreSQL, SQLite, Docker Compose, pytest, Ruff, GitHub Actions
 
-## Core tools
+### Support Desk API
 
-Python, Django, Django REST Framework, PostgreSQL, SQLite, REST APIs, pytest, Docker, Git, GitHub Actions
+[Repository](https://github.com/abdallasaad35/support-desk-api) · [CI status](https://github.com/abdallasaad35/support-desk-api/actions/workflows/ci.yml)
 
-## More about me
+A versioned API for customer support records and ticket workflows. It includes token authentication, assignment and status rules, staff comments, internal notes, ticket history, and searchable, filterable lists. The project runs locally with SQLite or with PostgreSQL through Docker Compose.
+
+**Tools:** Python, Django REST Framework, SQLite, PostgreSQL, Docker Compose, pytest, Ruff, OpenAPI
+
+## Technical focus
+
+- Python and Django REST Framework
+- REST API design, authentication, serializers, and permissions
+- Relational data modeling and SQL fundamentals
+- API documentation with OpenAPI and Swagger UI
+- Automated API tests, linting, and GitHub Actions
+- Docker Compose for local PostgreSQL development
+
+## Background
+
+I also bring customer-facing experience in telecom and delivery support. That work strengthened my communication, troubleshooting, and ability to follow issues through to resolution. I graduated in 2025 and am focused on starting my software career in backend development.
+
+## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/abdallasaad/)
-- [GitHub repositories](https://github.com/abdallasaad35?tab=repositories)
-
-I also bring customer-facing experience from telecom and delivery support, where clear communication, problem solving, and consistent service mattered every day.
+- [Email](mailto:abdallasaad164@gmail.com)
+- [All repositories](https://github.com/abdallasaad35?tab=repositories)
