@@ -10,7 +10,7 @@ A versioned Django REST API for customer records and support tickets. It include
 
 ### [Inventory and Orders API](https://github.com/abdallasaad35/inventory-orders-api)
 
-A Django REST API for product inventory and order workflows. It demonstrates atomic stock-aware order creation, price snapshots, audited inventory movements, safe cancellation and restocking, API documentation, tests, Docker, and GitHub Actions CI.
+A Django REST API for product inventory and order workflows. It demonstrates atomic stock-aware order creation, price snapshots, audited inventory movements, safe cancellation and restocking, API documentation, tests, Docker, and GitHub Actions CI. [Live API docs](https://abdallasaad.pythonanywhere.com/api/docs/)
 
 ## Core tools
 
