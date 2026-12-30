@@ -1,42 +1,34 @@
 # Abdalla Saad
 
-### Python Backend Developer | Django REST Framework | API Development
+**Junior Data Analyst · Python Backend Developer**  
+Cairo, Egypt · [LinkedIn](https://www.linkedin.com/in/abdallasaad/) · [Email](mailto:abdallasaad164@gmail.com)
 
-Based in Cairo, Egypt. I build documented REST APIs with Django REST Framework, relational data models, authentication, and clear business rules. My portfolio focuses on practical backend workflows and the decisions that keep them reliable.
+I build REST APIs and analyze the records behind business decisions. My telecom support experience led me to two questions I explore in my projects. How do we record what happened to a customer, and how do we know whether service improved?
 
-## Featured projects
+[Data analysis](#data-analysis) · [Backend development](#backend-development)
 
-### Inventory and Orders API
+## Data analysis
 
-[Repository](https://github.com/abdallasaad35/inventory-orders-api) · [Live API documentation](https://abdallasaad.pythonanywhere.com/api/docs/) · [CI status](https://github.com/abdallasaad35/inventory-orders-api/actions/workflows/ci.yml)
+I use SQL Server to prepare data, pandas to cross-check results and Power BI to explore patterns. Each project includes a visual walkthrough you can read without installing Power BI.
 
-A Django REST Framework API for inventory and order workflows. It demonstrates transactional order creation, stock validation, price snapshots, audited inventory movements, and safe cancellation with restocking. The public demo exposes the product catalog and API documentation; staff routes remain protected.
+| Case study | Finding | Report |
+| --- | --- | --- |
+| [Banking & credit risk](https://github.com/abdallasaad35/banking-credit-risk-analytics) | Among 30,000 cardholders, the group at least two months overdue accounted for **32.81%** of defaults despite a **69.55%** default rate. | [3 pages](https://github.com/abdallasaad35/banking-credit-risk-analytics#power-bi-gallery) |
+| [E-commerce retention](https://github.com/abdallasaad35/ecommerce-customer-analytics) | **932 of 3,970** eligible customers bought again the next month. I checked 78 cohort results in pandas. | [4 pages](https://github.com/abdallasaad35/ecommerce-customer-analytics#power-bi-gallery) |
+| [Call center performance](https://github.com/abdallasaad35/call-center-performance-analysis) | In **30,000 simulated calls**, two evening hours accounted for **40.47%** of abandoned calls. | [2 pages](https://github.com/abdallasaad35/call-center-performance-analysis#power-bi-gallery) |
 
-**Tools:** Python, Django REST Framework, PostgreSQL, SQLite, Docker Compose, pytest, Ruff, GitHub Actions
+## Backend development
 
-### Support Desk API
+I use Python, Django REST Framework and PostgreSQL to model business rules and test how APIs handle changes to shared records.
 
-[Repository](https://github.com/abdallasaad35/support-desk-api) · [CI status](https://github.com/abdallasaad35/support-desk-api/actions/workflows/ci.yml)
+### [Inventory and Orders API](https://github.com/abdallasaad35/inventory-orders-api)
 
-A versioned API for customer support records and ticket workflows. It includes token authentication, assignment and status rules, staff comments, internal notes, ticket history, and searchable, filterable lists. The project runs locally with SQLite or with PostgreSQL through Docker Compose.
+How should an order preserve its original price when the catalog changes? The API stores price snapshots, checks stock inside a transaction and records inventory movements when orders are placed or cancelled.
 
-**Tools:** Python, Django REST Framework, SQLite, PostgreSQL, Docker Compose, pytest, Ruff, OpenAPI
+[Live API documentation](https://abdallasaad.pythonanywhere.com/api/docs/) · [Automated tests](https://github.com/abdallasaad35/inventory-orders-api/actions/workflows/ci.yml)
 
-## Technical focus
+### [Support Desk API](https://github.com/abdallasaad35/support-desk-api)
 
-- Python and Django REST Framework
-- REST API design, authentication, serializers, and permissions
-- Relational data modeling and SQL fundamentals
-- API documentation with OpenAPI and Swagger UI
-- Automated API tests, linting, and GitHub Actions
-- Docker Compose for local PostgreSQL development
+Who can assign a ticket or read an internal note? This versioned API uses token authentication, staff permissions and a ticket history to track changes from the first customer request through resolution.
 
-## Background
-
-I also bring customer-facing experience in telecom and delivery support. That work strengthened my communication, troubleshooting, and ability to follow issues through to resolution. I graduated in 2025 and am focused on starting my software career in backend development.
-
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/abdallasaad/)
-- [Email](mailto:abdallasaad164@gmail.com)
-- [All repositories](https://github.com/abdallasaad35?tab=repositories)
+[Source and setup](https://github.com/abdallasaad35/support-desk-api#readme) · [Automated tests](https://github.com/abdallasaad35/support-desk-api/actions/workflows/ci.yml)
